@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Time!</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="quiz-container">
+      <h1>Quiz Time!</h1>
+
+      <label for="inputAnswer">What is my favorite color?</label>
+      <input type="text" id="inputAnswer" />
+      <p id="textInput-result"></p>
+
+      <label for="inputAnswer2">How old am I?</label>
+      <input type="number" id="inputAnswer2" />
+      <p id="textInput-result2"></p>
+
+      <label>What do I like to do on my freetime?</label>
+      <select id="inputAnswer3">
+        <option value="read">read</option>
+        <option value="Bird watch">Bird watch</option>
+        <option value="Listen to music" selected>Listen to music</option>
+      </select>
+      <p id="textInput-result3"></p>
+
+      <label>What is my favorite fruit?</label>
+      <input type="radio" id="Apple" name="fruits" value="Apple" />
+      <label for="Apple">Apple</label>
+      <input type="radio" id="Banana" name="fruits" value="Banana" />
+      <label for="Banana">Banana</label>
+      <input type="radio" id="Pear" name="fruits" value="Pear" />
+      <label for="Pear">Pear</label>
+      <p id="textInput-result4"></p>
+
+      <label>Where do I attend University?</label>
+      <textarea
+        id="inputAnswer5"
+        placeholder="Type your answer here"
+      ></textarea>
+      <p id="textInput-result5"></p>
+
+      <p id="attempts">Total attempts: 0</p>
+      <p id="score">Score: 0/100</p>
+
+      <button id="submitButton">Submit</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
